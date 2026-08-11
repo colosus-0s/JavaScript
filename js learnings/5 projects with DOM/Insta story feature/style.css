@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: aquamarine;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  height: 400px;
+  width: 265px;
+  background-color: #b9a98b;
+  /* border-radius: 80px 20px 80px 20px; */
+  border-radius: 30px;
+  border: 2px solid #000;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 0 80px 20px hsl(36, 94%, 13%);
+}
+
+.stories {
+  height: 120px;
+  width: 100%;
+  padding: 20px;
+  border-bottom: 1px solid #5a5151;
+  /* display: flex; */
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: linear-gradient(
+    150deg,
+    hsl(186, 76%, 16%),
+    hsl(233, 90%, 60%),
+    hsl(240, 56%, 43%)
+  );
+  box-shadow: 0 0 40px 30px hsl(186, 76%, 16%);
+}
+.stories::-webkit-scrollbar {
+  display: none;
+}
+
+.story {
+  border: 3px double rgb(255, 94, 0);
+  box-shadow: 0 0 70px 10px hsl(186, 67%, 25%);
+
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+
+  display: inline-block;
+}
+.story > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.full-screen {
+  height: 100%;
+  width: 100%;
+  /* background-color: red; */
+  position: absolute;
+  display: none;
+  background-size: cover;
+  background-position: center;
+}

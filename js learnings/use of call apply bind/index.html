@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Form</title>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-[#111] text-white min-h-screen flex flex-col items-center justify-center font-[Poppins]"
+  >
+    <!-- Form Container -->
+    <div
+      class="bg-[#333] w-[20vw] max-w-[450px] min-h-[400px] flex flex-col items-center justify-center rounded-lg shadow-lg border border-[#444] p-6 fixed top-10"
+    >
+      <h1 class="text-2xl font-semibold mb-4">Add User</h1>
+
+      <form class="w-full flex flex-col">
+        <!-- Name -->
+        <label for="name" class="block mb-3">
+          <span class="block mb-1">Name</span>
+          <input
+            id="name"
+            type="text"
+            name="name"
+            placeholder="Type your name..."
+            class="w-full px-4 py-2 bg-[#444] text-white rounded-md focus:outline-none"
+          />
+        </label>
+
+        <!-- Role -->
+        <label for="role" class="block mb-3">
+          <span class="block mb-1">Role</span>
+          <input
+            id="role"
+            type="text"
+            name="role"
+            placeholder="What is your role..."
+            class="w-full px-4 py-2 bg-[#444] text-white rounded-md focus:outline-none"
+          />
+        </label>
+
+        <!-- Bio -->
+        <label for="bio" class="block mb-3">
+          <span class="block mb-1">Bio</span>
+          <textarea
+            id="bio"
+            name="bio"
+            placeholder="Write something..."
+            class="w-full px-4 py-2 bg-[#444] text-white rounded-md focus:outline-none"
+          ></textarea>
+        </label>
+
+        <!-- Photo URL -->
+        <label for="photo" class="block mb-3">
+          <span class="block mb-1">Photo URL</span>
+          <input
+            id="photo"
+            type="url"
+            name="photo"
+            placeholder="Paste photo link..."
+            class="w-full px-4 py-2 bg-[#444] text-white rounded-md focus:outline-none"
+          />
+        </label>
+
+        <!-- Submit -->
+        <input
+          type="submit"
+          value="Submit"
+          class="w-full bg-[#333] text-white border border-[#444] rounded-md shadow hover:translate-y-[-2px] transition mt-4 py-2 cursor-pointer"
+        />
+      </form>
+    </div>
+
+    <!-- User Cards Section -->
+    <div
+      class=" users flex flex-wrap justify-start items-start gap-5  w-3/5 mt-[550px]"
+    ></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

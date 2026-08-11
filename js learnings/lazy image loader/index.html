@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lazy image loader</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        color: #fff;
+        background-color: #000;
+      }
+      h1{
+            text-align: center;
+            padding: 20px;
+      }
+      .container{
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+
+      }
+
+      .spacer{
+            height: 600px;
+
+      }
+
+      .lazy-loader{
+            display: block;
+            width: 100%;
+            height: auto;
+            margin: 30px 0;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+      }
+
+      .lazy-loader.loaded{
+            opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Lazy Loading Images with IntersectionObserver</h1>
+
+    <div class="container">
+      <p>
+        Scroll down to see the images load only when they enter the viewport
+      </p>
+
+      <div class="spacer"></div>
+
+      <img data-src="https://images.unsplash.com/photo-1760319726358-0bb6004ededd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDU5fHRvd0paRnNrcEdnfHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=500" alt="image-1" class="lazy-loader" />
+      <div class="spacer"></div>
+
+      <img data-src="https://images.unsplash.com/photo-1760532889970-ba83774c67c4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDM3fHRvd0paRnNrcEdnfHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=500" alt="image-2" class="lazy-loader" />
+      <div class="spacer"></div>
+
+      <img data-src="https://images.unsplash.com/photo-1760158968536-4282a9213aa9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDU0fHRvd0paRnNrcEdnfHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=500" alt="image-3" class="lazy-loader" />
+
+      <div class="spacer"></div>
+
+      <img data-src="https://images.unsplash.com/photo-1758941192713-36b1e9dce2ea?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDU3fHRvd0paRnNrcEdnfHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=500" alt="image-4" class="lazy-loader" />
+    </div>
+
+    <script src="scirpt.js"></script>
+  </body>
+</html>

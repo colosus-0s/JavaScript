@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes UI</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- FORM -->
+    <form>
+      <div class="form-container">
+        <h2>New Call</h2>
+
+        <label for=""
+          >Imae URL
+          <input
+            name="image"
+            required
+            type="text"
+            placeholder="https://example.com/photo.jpg"
+          />
+        </label>
+        <label for="name"
+          >Full Name
+          <input
+            name="fullname"
+            required
+            type="text"
+            placeholder="Enter full name"
+          />
+        </label>
+        <label for="home"
+          >Home Town
+          <input
+            name="home"
+            required
+            type="text"
+            placeholder="Enter home town"
+          />
+        </label>
+        <label for="purpose"
+          >Purpose
+          <input
+            name="purpose"
+            required
+            type="text"
+            placeholder="e.g., Quick appointment note"
+          />
+        </label>
+
+        <h4>Category</h4>
+        <div class="category">
+          <label id="emergency"
+            ><input required type="radio" name="choose" value="emergency" />
+            Emergency</label
+          >
+          <label id="important"
+            ><input required type="radio" name="choose" value="important" />
+            Important</label
+          >
+          <label id="urgent"
+            ><input required type="radio" name="choose" value="urgent" />
+            Urgent</label
+          >
+          <label id="no-rush"
+            ><input required type="radio" name="choose" value="no-rush" /> No
+            Rush</label
+          >
+        </div>
+
+        <button class="create">Create Note</button>
+        <button class="close">Close</button>
+      </div>
+    </form>
+
+    <!-- NOTE CARD -->
+    <div class="note-container">
+      <div class="left-icons">
+        <button id="add-note"><i class="ri-add-line"></i></button>
+        <button id="upBtn"><i class="ri-arrow-up-line"></i></button>
+        <button id="downBtn"><i class="ri-arrow-down-line"></i></button>
+      </div>
+
+      <div class="stack">
+        <!-- Card 1 -->
+      </div>
+      <div class="right-colors">
+        <span class="dot black"></span>
+        <span class="dot purple"></span>
+        <span class="dot orange"></span>
+        <span class="dot teal"></span>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

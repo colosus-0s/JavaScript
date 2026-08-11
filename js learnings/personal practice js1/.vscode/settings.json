@@ -1,0 +1,6 @@
+{
+      "liveServer.settings.port": 5501,
+      "workbench.editor.enablePreviewFromQuickOpen": true,
+      "npm.enableRunFromFolder": true,
+      "editor.tabSize": 4
+}

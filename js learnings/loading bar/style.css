@@ -1,0 +1,45 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f4f4f4;
+  margin: 0;
+}
+
+.loading-bar {
+  width: 200px;
+  height: 15px;
+  border: 2px solid #efefef;
+  border-radius: 10px;
+  overflow: hidden;
+
+}
+
+.progress {
+  width: 0;
+  height: 100%;
+  background: #000;
+  transition: width ease 0.3s;
+}
+
+.container {
+  height: 100px;
+  width: 300px;
+  background-color: rgb(159, 154, 154);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.percent{
+      margin-top: 15px;
+      color: #444;
+}
+
+.container h1{
+      font-size: 1.3rem;
+}

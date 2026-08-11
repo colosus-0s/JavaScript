@@ -1,0 +1,299 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+form {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ---------- FORM ---------- */
+.form-container {
+  width: 450px;
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  display: none;
+  z-index: 99;
+}
+
+.form-container h2 {
+  margin-bottom: 10px;
+}
+
+.form-container > label {
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-container input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.form-container h4 {
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+.category {
+  width: 80%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.category label {
+  padding: 0 10px;
+  border-radius: 20px;
+  /* border: 1px solid #aaa; */
+  font-size: 14px;
+}
+
+.category input {
+  margin-left: -10px;
+  margin-bottom: 0px;
+}
+
+/* #emergency {
+  border: 2px solid rgb(199, 7, 7);
+}
+#important {
+  border: 2px solid orange;
+}
+
+#urgent {
+  border: 2px solid purple;
+}
+
+#no-rush {
+  border: 2px solid gray;
+} */
+button.create {
+  width: 100%;
+  background: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  margin-top: 14px;
+}
+
+button.close {
+  width: 100%;
+  background: #e74c3c;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* ---------- NOTE CONTAINER ---------- */
+.note-container {
+  position: relative;
+  width: 400px;
+  display: initial; /* hide initially */
+}
+
+.left-icons {
+  position: absolute;
+  left: -20px;
+  top: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.left-icons button {
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.stack {
+  width: 80%;
+  position: relative;
+  background: white;
+  border-radius: 12px;
+  /* padding: 20px; */
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin: -20px auto;
+}
+
+/* .stack::before,
+.stack::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  bottom: -8px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  z-index: -1;
+}
+
+.stack::after {
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  bottom: -16px;
+  background: #fff;
+  z-index: -2;
+} */
+
+.note-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* .note-card:nth-child(1){
+  z-index: 3;
+  transform: translateY(0px) scale(1);
+
+  
+
+}
+.note-card:nth-child(2){
+  transform: translateY(10px) scale(0.98);
+
+  z-index: 2;
+  opacity: 0.9;
+}
+
+.note-card:nth-child(3){
+  z-index: 1;
+  transform: translateY(5px) scale(0.96);
+  opacity: 0.7;
+
+}
+
+.note-card:nth-child(4){
+  z-index: 0;
+  transform: translateY(20px) scale(0.91);
+
+} */
+.left-section {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.profile-pic {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.right-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 6px;
+}
+
+.left-section h3 {
+  margin: 0;
+}
+.right-section p {
+  font-size: 14px;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  color: #333;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button.call {
+  background: black;
+  color: white;
+}
+
+button.msg {
+  background: #eee;
+}
+
+.right-colors {
+  position: absolute;
+  right: -10px;
+  top: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: block;
+}
+
+.black {
+  background: black;
+}
+.purple {
+  background: purple;
+}
+.orange {
+  background: orange;
+}
+.teal {
+  background: teal;
+}

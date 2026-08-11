@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: cornflowerblue;
+}
+
+.card {
+  border-radius: 10px;
+  height: 350px;
+  width: 250px;
+  background-color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.card > img {
+  height: 50%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  object-position: center;
+}
+
+.card > h1 {
+  font-size: 25px;
+  margin: 10px 0;
+  font-weight: 700;
+}
+
+.card > h5 {
+  font-size: 20px;
+  color: red;
+  margin-bottom: 20px;
+}
+
+.button-container >button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: transparent;
+  color: #fff;
+  background-color: rgb(140, 162, 106);
+  margin: 5px;
+  cursor: pointer;
+}
+
+
