@@ -3,6 +3,17 @@ canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
 let ctx = canvas.getContext("2d");
 
+
+let mouse = {
+      x:undefined,
+      y:undefined
+}
+
+window.addEventListener('mousemove',function(event){
+      mouse.x = event.x
+      mouse.y = event.y
+})
+
 function Circle(x, y, px, py, r) {
   this.x = x;
   this.y = y;
@@ -28,18 +39,27 @@ function Circle(x, y, px, py, r) {
     this.x += this.px;
     this.y += this.py;
 
+    if(mouse.x - this.x< 50 && mouse.x - this.x > -50 && mouse.y - this.y<50 && mouse.y - this.y > -50){
+      this.r+=2
+    }else if(this.r >=2){
+      this.r -=2
+    }
+
+
+
     this.draw()
   };
 }
 
+
 let cirlceArray = [];
 
-for (let i = 0; i < 100; i++) {
-  let r = Math.random()*10;
+for (let i = 0; i < 1000; i++) {
+  let r = Math.random()*20;
   let x = Math.random() * (innerWidth - 2*r)+r;
   let y = Math.random() * (innerWidth - 2*r)+r;
-  let px = (Math.random() - 0.5) * 4;
-  let py = (Math.random() - 0.5) * 4;
+  let px = (Math.random() - 0.5) *2 ;
+  let py = (Math.random() - 0.5) *2;
 
   cirlceArray.push(new Circle(x, y, px, py, r));
 }
